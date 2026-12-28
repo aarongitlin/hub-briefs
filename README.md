@@ -2,12 +2,13 @@
 
 Newest first. This page is regenerated on every sync, so edits here are overwritten.
 
-**Latest weekly:** [Week ending Dec 20, 2026](personal-briefs/weekly-2026-12-20.md)  
-**Latest daily:** [Dec 27, 2026](personal-briefs/briefing-2026-12-27.md)  
+**Latest weekly:** [Week ending Dec 27, 2026](personal-briefs/weekly-2026-12-27.md)  
+**Latest daily:** [Dec 28, 2026](personal-briefs/briefing-2026-12-28.md)  
 **Work-agent prompt:** [work-weekly-brief-prompt.md](personal-briefs/work-weekly-brief-prompt.md)
 
 ## Weekly
 
+- [Week ending Dec 27, 2026](personal-briefs/weekly-2026-12-27.md)
 - [Week ending Dec 20, 2026](personal-briefs/weekly-2026-12-20.md)
 - [Week ending Dec 13, 2026](personal-briefs/weekly-2026-12-13.md)
 - [Week ending Dec 6, 2026](personal-briefs/weekly-2026-12-06.md)
@@ -23,6 +24,7 @@ Newest first. This page is regenerated on every sync, so edits here are overwrit
 
 ### December 2026
 
+- [Dec 28, 2026](personal-briefs/briefing-2026-12-28.md)
 - [Dec 27, 2026](personal-briefs/briefing-2026-12-27.md)
 - [Dec 26, 2026](personal-briefs/briefing-2026-12-26.md)
 - [Dec 25, 2026](personal-briefs/briefing-2026-12-25.md)
