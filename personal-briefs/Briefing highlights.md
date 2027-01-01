@@ -3,7 +3,7 @@
 
 Read [[The Death of Product Design]] and reminded me of some of what I’ve read before about shopping becoming more of a commodity, with brands and individual websites becoming obsolete. This article makes a case of UI interfaces going the same route. People request information and it is shown to them in the way they prefer. Sources (like your bank) just become APIs. Your OS or device or agent shows it to you in a way that makes sense. No designer at the bank “makes” an interface.
 
-A scary but also exciting time to think of what interface design meana
+A scary but also exciting time to think of what interface design means.
 
 ## [[2026-11-25]]
 
